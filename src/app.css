@@ -165,3 +165,28 @@
     white-space: nowrap;
   }
 }
+
+/* Layout fixes (2026-12-23 user list):
+   1. Homepage background graphic was a fixed 1280px-wide layer, so on
+      wider screens it stopped short of the edges. Fill viewport width.
+   2. Its wrapper had a fixed height per breakpoint (4836px mobile vs
+      4371px page), leaving ~487px of empty scroll below the mobile
+      footer. Stretch between top/bottom instead of fixed height.
+   3. Homepage VIEW FULL ITINERARY stretched to the footer's 1500px max
+      while the stamp grid container is 1260px on desktop. Match it.
+   4. Day-page hero (stamp + title) sat inside 64px side padding on
+      desktop. Widen it to span the full content width. */
+[data-name='image 8'] {
+  width: 100vw !important;
+}
+div:has(> [data-name='image 8']) {
+  height: auto !important;
+}
+[data-breakpoint]:has([data-name='Grid']) footer [data-name='inner'] {
+  width: min(1260px, 100%) !important;
+}
+@media (min-width: 1280px) {
+  section[data-name^='Feature gallery'] > div > div > div:first-child {
+    width: calc(100% + 128px) !important;
+  }
+}
