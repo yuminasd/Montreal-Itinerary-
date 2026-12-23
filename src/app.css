@@ -192,14 +192,14 @@ div:has(> [data-name='image 8']) {
 }
 
 /* Layout fixes round 2 (2026-12-23 user list):
-   1. Delete VIEW FULL ITINERARY link on homepage (header Full Itinerary
+   1. Delete VIEW FULL ITINERARY link everywhere (header Full Itinerary
       button is a separate element and stays).
    2. Day pages on mobile: hero was 360px wide while At a glance/Food/
       Shopping sections and Back/Next sat inside 24px side padding
       (307px). Remove that padding and let text blocks fill, so hero,
       sections, and Back/Next all span the same width.
    3. Footer JAY & ALLYSSA / 2026-2027 at 20px is too large on mobile. */
-[data-breakpoint]:has([data-name='Grid']) footer a[data-name='inner'] {
+footer a[data-name='inner'] {
   display: none !important;
 }
 @media (max-width: 799px) {
