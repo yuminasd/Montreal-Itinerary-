@@ -1,0 +1,167 @@
+@import 'tailwindcss';
+
+@font-face { font-family: "Crimson Text:Regular"; font-style: normal; src: url("/assets/fonts/CrimsonText-Regular_2"); font-display: block; }
+@font-face { font-family: "DM Sans:Bold"; font-style: normal; src: url("/assets/fonts/DMSans_opsz_wght__1"); font-display: block; }
+@font-face { font-family: "DM Sans:Regular"; font-style: normal; src: url("/assets/fonts/DMSans_opsz_wght__1"); font-display: block; }
+@font-face { font-family: "Fragment Mono:Regular"; font-style: normal; src: url("/assets/fonts/FragmentMono-Regular_1"); font-display: block; }
+@font-face { font-family: "Inter:Bold"; font-style: normal; src: url("/assets/fonts/Inter_1"); font-display: block; }
+@font-face { font-family: "Inter:Medium"; font-style: normal; src: url("/assets/fonts/Inter_1"); font-display: block; }
+@font-face { font-family: "Inter:Regular"; font-style: normal; src: url("/assets/fonts/Inter_1"); font-display: block; }
+@font-face { font-family: "Inter:Semi Bold"; font-style: normal; src: url("/assets/fonts/Inter_1"); font-display: block; }
+@font-face { font-family: "Roboto Mono:Regular"; font-style: normal; src: url("/assets/fonts/RobotoMono_wght__2"); font-display: block; }
+@font-face { font-family: "Rubik:Black"; font-style: normal; src: url("/assets/fonts/Rubik_wght__2"); font-display: block; }
+@font-face { font-family: "Rubik:Bold"; font-style: normal; src: url("/assets/fonts/Rubik_wght__2"); font-display: block; }
+@font-face { font-family: "Rubik:ExtraBold"; font-style: normal; src: url("/assets/fonts/Rubik_wght__2"); font-display: block; }
+@font-face { font-family: "Rubik:SemiBold"; font-style: normal; src: url("/assets/fonts/Rubik_wght__2"); font-display: block; }
+
+/* Fix: Make export referenced 'cinema sunday:Regular' with no @font-face and no
+   font file bundled, so headings fell back to Georgia. Self-host supplied TTF. */
+@font-face {
+  font-family: 'cinema sunday:Regular';
+  src: url('/assets/fonts/cinema-sunday.ttf') format('truetype');
+  font-style: normal;
+  font-weight: 400;
+  font-display: block;
+}
+
+
+/* Casual Human + At Hauss were also referenced with no @font-face/file in
+   the Make export. Self-host supplied Regular OTFs. Tailwind arbitrary
+   font-['Casual_Human:Regular'] compiles underscore to space. */
+@font-face {
+  font-family: 'Casual Human:Regular';
+  src: url('/assets/fonts/CasualHuman.otf') format('opentype');
+  font-style: normal;
+  font-weight: 400;
+  font-display: block;
+}
+@font-face {
+  font-family: 'Casual_Human:Regular';
+  src: url('/assets/fonts/CasualHuman.otf') format('opentype');
+  font-style: normal;
+  font-weight: 400;
+  font-display: block;
+}
+@font-face {
+  font-family: 'At Hauss:Regular';
+  src: url('/assets/fonts/AtHauss-Regular.otf') format('opentype');
+  font-style: normal;
+  font-weight: 400;
+  font-display: block;
+}
+@font-face {
+  font-family: 'At_Hauss:Regular';
+  src: url('/assets/fonts/AtHauss-Regular.otf') format('opentype');
+  font-style: normal;
+  font-weight: 400;
+  font-display: block;
+}
+
+@font-face {
+  font-family: 'Rubik:ExtraBold';
+  src: url('/assets/fonts/Rubik_wght__2') format('truetype');
+  font-style: normal;
+  font-weight: 800;
+  font-display: block;
+}
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  :where(a, button, input, select, textarea, summary, [role='button'], [role='tab']):focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 2px;
+  }
+
+  :where([data-breakpoint]) {
+    min-height: 100dvh;
+    cursor: image-set(url('/assets/2e72b08267b49a64c34427dee416ebb6c93ab737.png') 3x) 0 0, auto;
+  }
+
+  :where(#itinerary) {
+    scroll-margin-top: 108px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      scroll-behavior: auto !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+@layer utilities {
+  [data-breakpoint] > header {
+    inset-inline: 0;
+    margin-inline: auto;
+    max-width: 100%;
+  }
+
+  [data-breakpoint] > main {
+    max-width: 100%;
+  }
+
+  [data-breakpoint] [data-name='Grid'] > * {
+    min-width: min(360px, 100%);
+  }
+
+  [data-breakpoint] [data-name='Grid'] a {
+    cursor: pointer;
+  }
+
+  [data-site-hover] {
+    transition: scale .5s cubic-bezier(0,.745,.355,1), rotate .5s cubic-bezier(0,.745,.355,1), translate .3s cubic-bezier(.215,.61,.355,1);
+  }
+
+  [data-site-hover='button'] {
+    transition-duration: .3s;
+  }
+
+  @media (hover: hover) {
+    [data-site-hover='button']:hover, [data-site-hover='stamp']:hover {
+      scale: .98;
+    }
+    [data-site-hover='tilt']:hover {
+      scale: 1.01;
+      rotate: 1deg;
+    }
+    a:hover [data-site-hover='arrow'] {
+      translate: 10px -10px;
+    }
+  }
+
+  @media (max-width: 374px) {
+    [data-breakpoint] > header > div {
+      gap: max(56px, calc(100vw - 255px));
+    }
+  }
+}
+
+/* Mobile fix: Make design reuses desktop-width header menu (394px title +
+   120px gap) inside the 375px breakpoint, overflowing. Compact it. */
+@media (max-width: 799px) {
+  [data-breakpoint] header {
+    width: 100vw !important;
+    max-width: 100vw;
+  }
+  [data-breakpoint] [data-name='Menu'] {
+    gap: 10px !important;
+    max-width: calc(100vw - 48px);
+  }
+  [data-breakpoint] [data-name='Menu'] [class*='Casual_Human'] {
+    font-size: 21px !important;
+    width: auto !important;
+    white-space: nowrap;
+  }
+  [data-breakpoint] [data-name='Menu'] a,
+  [data-breakpoint] [data-name='Menu'] button {
+    white-space: nowrap;
+  }
+}
