@@ -223,3 +223,10 @@ footer a[data-name='inner'] {
     font-size: 13px !important;
   }
 }
+
+/* Day hero title strip: fixed 1132/1152px (desktop) / 716/736px (tablet)
+   in the export, so its top stroke ended short of the full-width hero
+   border and the title centred inside that narrower box. Span full width. */
+section[data-name^='Feature gallery'] div[class*='top-[360px]'] {
+  width: 100% !important;
+}
