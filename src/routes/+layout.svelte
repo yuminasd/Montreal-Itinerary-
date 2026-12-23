@@ -2,6 +2,9 @@
 	import '../app.css';
 	import { onMount } from 'svelte';
 	import { afterNavigate } from '$app/navigation';
+	import { page } from '$app/state';
+	import ReelCarousel from '#lib/ReelCarousel.svelte';
+	const day = $derived(page.url.pathname.replace(/^\//, ''));
 	let { children } = $props();
 	let root: HTMLDivElement;
 
@@ -48,4 +51,5 @@
 
 <div bind:this={root} class="min-h-screen overflow-x-clip bg-[#fdf9f6]" onerrorcapture={onError}>
 	{@render children()}
+	{#key day}<ReelCarousel {day} />{/key}
 </div>

@@ -332,7 +332,7 @@ let width = $state(1280);
         <p class="leading-[1.2]">CATHEDRAL</p>
       </div>
       <div class="flex flex-col justify-center relative shrink-0 text-[8.529px] w-full" data-node-id="64:34188">
-        <p class="leading-[1.2]">JAN.27</p>
+        <p class="leading-[1.2]">DEC.27</p>
       </div>
     </div>
 {/snippet}
@@ -385,7 +385,7 @@ let width = $state(1280);
         At a glance
       </h5>
       <div class="[word-break:break-word] flex flex-col font-['Fragment_Mono:Regular',monospace] justify-center leading-[0] min-w-full not-italic relative shrink-0 text-[#f85452] text-[12px] tracking-[-0.02em] w-[min-content]" data-node-id="64:33256">
-        <p class="leading-[1.2]">Trendy Brunch, designer shopping on Rue Saint-Paul and the Old Port, then Montreal after dark with the glowing ferris wheel and AURA lighting show at the Basilca</p>
+        <p class="leading-[1.2]">Trendy Brunch, designer shopping on Rue Saint-Paul and the Old Port, then Montreal after dark with the glowing ferris wheel and AURA lighting show at the Basilica</p>
       </div>
     </div>
 {/snippet}
@@ -882,7 +882,7 @@ let width = $state(1280);
         <p class="leading-[1.2]">CATHEDRAL</p>
       </div>
       <div class="flex flex-col justify-center relative shrink-0 text-[8.529px] w-full" data-node-id="64:33936">
-        <p class="leading-[1.2]">JAN.27</p>
+        <p class="leading-[1.2]">DEC.27</p>
       </div>
     </div>
 {/snippet}
@@ -935,7 +935,7 @@ let width = $state(1280);
         At a glance
       </h5>
       <div class="[word-break:break-word] flex flex-col font-['Fragment_Mono:Regular',monospace] justify-center leading-[0] min-w-full not-italic relative shrink-0 text-[#f85452] text-[14px] tracking-[-0.02em] w-[min-content]" data-node-id="64:33142">
-        <p class="leading-[1.2]">Trendy Brunch, designer shopping on Rue Saint-Paul and the Old Port, then Montreal after dark with the glowing ferris wheel and AURA lighting show at the Basilca</p>
+        <p class="leading-[1.2]">Trendy Brunch, designer shopping on Rue Saint-Paul and the Old Port, then Montreal after dark with the glowing ferris wheel and AURA lighting show at the Basilica</p>
       </div>
     </div>
 {/snippet}
@@ -1448,7 +1448,7 @@ let width = $state(1280);
         <p class="leading-[1.2]">CATHEDRAL</p>
       </div>
       <div class="flex flex-col justify-center relative shrink-0 text-[8.529px] w-full" data-node-id="64:33684">
-        <p class="leading-[1.2]">JAN.27</p>
+        <p class="leading-[1.2]">DEC.27</p>
       </div>
     </div>
 {/snippet}
@@ -1501,7 +1501,7 @@ let width = $state(1280);
         At a glance
       </h5>
       <div class="[word-break:break-word] flex flex-col font-['Fragment_Mono:Regular',monospace] justify-center leading-[0] min-w-full not-italic relative shrink-0 text-[#f85452] text-[14px] tracking-[-0.02em] w-[min-content]" data-node-id="64:33025">
-        <p class="leading-[1.2]">Trendy Brunch, designer shopping on Rue Saint-Paul and the Old Port, then Montreal after dark with the glowing ferris wheel and AURA lighting show at the Basilca</p>
+        <p class="leading-[1.2]">Trendy Brunch, designer shopping on Rue Saint-Paul and the Old Port, then Montreal after dark with the glowing ferris wheel and AURA lighting show at the Basilica</p>
       </div>
     </div>
 {/snippet}

@@ -77,7 +77,7 @@ let width = $state(1280);
         <p class="leading-[1.2]">POUTINE</p>
       </div>
       <div class="flex flex-col justify-center relative shrink-0 text-[8.529px] w-full" data-node-id="64:32423">
-        <p class="leading-[1.2]">JAN.26</p>
+        <p class="leading-[1.2]">DEC.26</p>
       </div>
     </div>
 {/snippet}
@@ -422,7 +422,7 @@ let width = $state(1280);
         <p class="leading-[1.2]">POUTINE</p>
       </div>
       <div class="flex flex-col justify-center relative shrink-0 text-[8.529px] w-full" data-node-id="64:32347">
-        <p class="leading-[1.2]">JAN.26</p>
+        <p class="leading-[1.2]">DEC.26</p>
       </div>
     </div>
 {/snippet}
@@ -783,7 +783,7 @@ let width = $state(1280);
         <p class="leading-[1.2]">POUTINE</p>
       </div>
       <div class="flex flex-col justify-center relative shrink-0 text-[8.529px] w-full" data-node-id="64:32271">
-        <p class="leading-[1.2]">JAN.26</p>
+        <p class="leading-[1.2]">DEC.26</p>
       </div>
     </div>
 {/snippet}

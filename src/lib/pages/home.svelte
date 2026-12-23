@@ -306,7 +306,7 @@ let width = $state(1280);
         <p class="leading-[1.2]">POUTINE</p>
       </div>
       <div class="flex flex-col justify-center relative shrink-0 text-[8.529px] w-full" data-node-id="63:4297">
-        <p class="leading-[1.2]">JAN.26</p>
+        <p class="leading-[1.2]">DEC.26</p>
       </div>
     </div>
 {/snippet}
@@ -700,7 +700,7 @@ let width = $state(1280);
         <p class="leading-[1.2]">CATHEDRAL</p>
       </div>
       <div class="flex flex-col justify-center relative shrink-0 text-[8.529px] w-full" data-node-id="63:4615">
-        <p class="leading-[1.2]">JAN.27</p>
+        <p class="leading-[1.2]">DEC.27</p>
       </div>
     </div>
 {/snippet}
@@ -763,7 +763,7 @@ let width = $state(1280);
         <p class="leading-[1.2]">Bagel</p>
       </div>
       <div class="flex flex-col justify-center relative shrink-0 text-[8.529px] w-full" data-node-id="63:4628">
-        <p class="leading-[1.2]">JAN.28</p>
+        <p class="leading-[1.2]">DEC.28</p>
       </div>
     </div>
 {/snippet}
@@ -1138,7 +1138,7 @@ let width = $state(1280);
         <p class="leading-[1.2]">Castle </p>
       </div>
       <div class="flex flex-col justify-center relative shrink-0 text-[8.529px] w-full" data-node-id="63:4927">
-        <p class="leading-[1.2]">JAN.29</p>
+        <p class="leading-[1.2]">DEC.29</p>
       </div>
     </div>
 {/snippet}
@@ -1263,7 +1263,7 @@ let width = $state(1280);
         <p class="leading-[1.2]">SLIDE</p>
       </div>
       <div class="flex flex-col justify-center relative shrink-0 text-[8.529px] w-full" data-node-id="63:4989">
-        <p class="leading-[1.2]">JAN.30</p>
+        <p class="leading-[1.2]">DEC.30</p>
       </div>
     </div>
 {/snippet}
@@ -1995,7 +1995,7 @@ let width = $state(1280);
         <p class="leading-[1.2]">THREADS</p>
       </div>
       <div class="flex flex-col justify-center relative shrink-0 text-[8.529px] w-full" data-node-id="63:5658">
-        <p class="leading-[1.2]">JAN.31</p>
+        <p class="leading-[1.2]">DEC.31</p>
       </div>
     </div>
 {/snippet}
@@ -2754,7 +2754,7 @@ let width = $state(1280);
         <p class="leading-[1.2]">POUTINE</p>
       </div>
       <div class="flex flex-col justify-center relative shrink-0 text-[8.529px] w-full" data-node-id="63:2576">
-        <p class="leading-[1.2]">JAN.26</p>
+        <p class="leading-[1.2]">DEC.26</p>
       </div>
     </div>
 {/snippet}
@@ -3148,7 +3148,7 @@ let width = $state(1280);
         <p class="leading-[1.2]">CATHEDRAL</p>
       </div>
       <div class="flex flex-col justify-center relative shrink-0 text-[8.529px] w-full" data-node-id="63:2894">
-        <p class="leading-[1.2]">JAN.27</p>
+        <p class="leading-[1.2]">DEC.27</p>
       </div>
     </div>
 {/snippet}
@@ -3211,7 +3211,7 @@ let width = $state(1280);
         <p class="leading-[1.2]">Bagel</p>
       </div>
       <div class="flex flex-col justify-center relative shrink-0 text-[8.529px] w-full" data-node-id="63:2907">
-        <p class="leading-[1.2]">JAN.28</p>
+        <p class="leading-[1.2]">DEC.28</p>
       </div>
     </div>
 {/snippet}
@@ -3586,7 +3586,7 @@ let width = $state(1280);
         <p class="leading-[1.2]">Castle </p>
       </div>
       <div class="flex flex-col justify-center relative shrink-0 text-[8.529px] w-full" data-node-id="63:3206">
-        <p class="leading-[1.2]">JAN.29</p>
+        <p class="leading-[1.2]">DEC.29</p>
       </div>
     </div>
 {/snippet}
@@ -3711,7 +3711,7 @@ let width = $state(1280);
         <p class="leading-[1.2]">SLIDE</p>
       </div>
       <div class="flex flex-col justify-center relative shrink-0 text-[8.529px] w-full" data-node-id="63:3268">
-        <p class="leading-[1.2]">JAN.30</p>
+        <p class="leading-[1.2]">DEC.30</p>
       </div>
     </div>
 {/snippet}
@@ -4443,7 +4443,7 @@ let width = $state(1280);
         <p class="leading-[1.2]">THREADS</p>
       </div>
       <div class="flex flex-col justify-center relative shrink-0 text-[8.529px] w-full" data-node-id="63:3937">
-        <p class="leading-[1.2]">JAN.31</p>
+        <p class="leading-[1.2]">DEC.31</p>
       </div>
     </div>
 {/snippet}
@@ -5218,7 +5218,7 @@ let width = $state(1280);
         <p class="leading-[1.2]">POUTINE</p>
       </div>
       <div class="flex flex-col justify-center relative shrink-0 text-[8.529px] w-full" data-node-id="63:855">
-        <p class="leading-[1.2]">JAN.26</p>
+        <p class="leading-[1.2]">DEC.26</p>
       </div>
     </div>
 {/snippet}
@@ -5612,7 +5612,7 @@ let width = $state(1280);
         <p class="leading-[1.2]">CATHEDRAL</p>
       </div>
       <div class="flex flex-col justify-center relative shrink-0 text-[8.529px] w-full" data-node-id="63:1173">
-        <p class="leading-[1.2]">JAN.27</p>
+        <p class="leading-[1.2]">DEC.27</p>
       </div>
     </div>
 {/snippet}
@@ -5675,7 +5675,7 @@ let width = $state(1280);
         <p class="leading-[1.2]">Bagel</p>
       </div>
       <div class="flex flex-col justify-center relative shrink-0 text-[8.529px] w-full" data-node-id="63:1186">
-        <p class="leading-[1.2]">JAN.28</p>
+        <p class="leading-[1.2]">DEC.28</p>
       </div>
     </div>
 {/snippet}
@@ -6050,7 +6050,7 @@ let width = $state(1280);
         <p class="leading-[1.2]">Castle </p>
       </div>
       <div class="flex flex-col justify-center relative shrink-0 text-[8.529px] w-full" data-node-id="63:1485">
-        <p class="leading-[1.2]">JAN.29</p>
+        <p class="leading-[1.2]">DEC.29</p>
       </div>
     </div>
 {/snippet}
@@ -6175,7 +6175,7 @@ let width = $state(1280);
         <p class="leading-[1.2]">SLIDE</p>
       </div>
       <div class="flex flex-col justify-center relative shrink-0 text-[8.529px] w-full" data-node-id="63:1547">
-        <p class="leading-[1.2]">JAN.30</p>
+        <p class="leading-[1.2]">DEC.30</p>
       </div>
     </div>
 {/snippet}
@@ -6907,7 +6907,7 @@ let width = $state(1280);
         <p class="leading-[1.2]">THREADS</p>
       </div>
       <div class="flex flex-col justify-center relative shrink-0 text-[8.529px] w-full" data-node-id="63:2216">
-        <p class="leading-[1.2]">JAN.31</p>
+        <p class="leading-[1.2]">DEC.31</p>
       </div>
     </div>
 {/snippet}

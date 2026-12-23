@@ -332,7 +332,7 @@ let width = $state(1280);
         Activity
       </h5>
       <div class="[word-break:break-word] flex flex-col font-['Fragment_Mono:Regular',monospace] justify-center leading-[0] min-w-full not-italic relative shrink-0 text-[#f85452] text-[12px] tracking-[-0.02em] w-[min-content]" data-node-id="64:46423">
-        <p class="leading-[1.2] mb-0">Sacret Heart of Jesus Chruch</p>
+        <p class="leading-[1.2] mb-0">Sacred Heart of Jesus Church</p>
         <p class="leading-[1.2] mb-0">Cove Beauty for couples nail</p>
         <p class="leading-[1.2]">Bota Bota - spa</p>
       </div>
@@ -798,7 +798,7 @@ let width = $state(1280);
         Activity
       </h5>
       <div class="[word-break:break-word] flex flex-col font-['Fragment_Mono:Regular',monospace] justify-center leading-[0] min-w-full not-italic relative shrink-0 text-[#f85452] text-[14px] tracking-[-0.02em] w-[min-content]" data-node-id="64:46238">
-        <p class="leading-[1.2] mb-0">Sacret Heart of Jesus Chruch</p>
+        <p class="leading-[1.2] mb-0">Sacred Heart of Jesus Church</p>
         <p class="leading-[1.2] mb-0">Cove Beauty for couples nail</p>
         <p class="leading-[1.2]">Bota Bota - spa</p>
       </div>
@@ -1280,7 +1280,7 @@ let width = $state(1280);
         Activity
       </h5>
       <div class="[word-break:break-word] flex flex-col font-['Fragment_Mono:Regular',monospace] justify-center leading-[0] min-w-full not-italic relative shrink-0 text-[#f85452] text-[14px] tracking-[-0.02em] w-[min-content]" data-node-id="64:46053">
-        <p class="leading-[1.2] mb-0">Sacret Heart of Jesus Chruch</p>
+        <p class="leading-[1.2] mb-0">Sacred Heart of Jesus Church</p>
         <p class="leading-[1.2] mb-0">Cove Beauty for couples nail</p>
         <p class="leading-[1.2]">Bota Bota - spa</p>
       </div>

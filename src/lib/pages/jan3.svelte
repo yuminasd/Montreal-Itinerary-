@@ -155,7 +155,7 @@ let width = $state(1280);
         At a glance
       </h5>
       <div class="[word-break:break-word] flex flex-col font-['Fragment_Mono:Regular',monospace] justify-center leading-[0] min-w-full not-italic relative shrink-0 text-[#f85452] text-[12px] tracking-[-0.02em] w-[min-content]" data-node-id="64:47971">
-        <p class="leading-[1.2]">Once last quick sleep with a 6:15am rush to the airport and back to Calgary</p>
+        <p class="leading-[1.2]">One last quick sleep with a 6:15am rush to the airport and back to Calgary</p>
       </div>
     </div>
 {/snippet}
@@ -419,7 +419,7 @@ let width = $state(1280);
         At a glance
       </h5>
       <div class="[word-break:break-word] flex flex-col font-['Fragment_Mono:Regular',monospace] justify-center leading-[0] min-w-full not-italic relative shrink-0 text-[#f85452] text-[14px] tracking-[-0.02em] w-[min-content]" data-node-id="64:47752">
-        <p class="leading-[1.2]">Once last quick sleep with a 6:15am rush to the airport and back to Calgary</p>
+        <p class="leading-[1.2]">One last quick sleep with a 6:15am rush to the airport and back to Calgary</p>
       </div>
     </div>
 {/snippet}
@@ -699,7 +699,7 @@ let width = $state(1280);
         At a glance
       </h5>
       <div class="[word-break:break-word] flex flex-col font-['Fragment_Mono:Regular',monospace] justify-center leading-[0] min-w-full not-italic relative shrink-0 text-[#f85452] text-[14px] tracking-[-0.02em] w-[min-content]" data-node-id="64:47533">
-        <p class="leading-[1.2]">Once last quick sleep with a 6:15am rush to the airport and back to Calgary</p>
+        <p class="leading-[1.2]">One last quick sleep with a 6:15am rush to the airport and back to Calgary</p>
       </div>
     </div>
 {/snippet}
