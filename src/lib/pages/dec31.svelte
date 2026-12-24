@@ -799,7 +799,7 @@ let width = $state(1280);
         At a glance
       </h5>
       <div class="[word-break:break-word] flex flex-col font-['Fragment_Mono:Regular',monospace] justify-center leading-[0] min-w-full not-italic relative shrink-0 text-[#f85452] text-[12px] tracking-[-0.02em] w-[min-content]" data-node-id="64:39534">
-        <p class="leading-[1.2]">The biggest night of the trip. an art gallery. A romantic dinner or bar hopping in Old Montreal</p>
+        <p class="leading-[1.2]">The biggest night of the trip. an art gallery. A romantic dinner and an evening stroll in Old Montreal</p>
       </div>
     </div>
 {/snippet}
@@ -814,7 +814,7 @@ let width = $state(1280);
         <p class="leading-[1.2] mb-0">Wolf & Workman</p>
         <p class="leading-[1.2] mb-0">Stash Cafe</p>
         <p class="leading-[1.2] mb-0">Pub St.Pierre</p>
-        <p class="leading-[1.2]">Carmin Square - duck confit</p>
+        <p class="leading-[1.2]">Carmin Square</p>
       </div>
     </div>
 {/snippet}
@@ -827,7 +827,7 @@ let width = $state(1280);
       </h5>
       <div class="[word-break:break-word] flex flex-col font-['Fragment_Mono:Regular',monospace] justify-center leading-[0] min-w-full not-italic relative shrink-0 text-[#f85452] text-[12px] tracking-[-0.02em] w-[min-content]" data-node-id="64:39543">
         <p class="leading-[1.2] mb-0">MBAM - Chiharu Shiota exhibition</p>
-        <p class="leading-[1.2]">bar hopping</p>
+        <p class="leading-[1.2]">evening stroll</p>
       </div>
     </div>
 {/snippet}
@@ -1756,7 +1756,7 @@ let width = $state(1280);
         At a glance
       </h5>
       <div class="[word-break:break-word] flex flex-col font-['Fragment_Mono:Regular',monospace] justify-center leading-[0] min-w-full not-italic relative shrink-0 text-[#f85452] text-[14px] tracking-[-0.02em] w-[min-content]" data-node-id="64:39334">
-        <p class="leading-[1.2]">The biggest night of the trip. an art gallery. A romantic dinner or bar hopping in Old Montreal</p>
+        <p class="leading-[1.2]">The biggest night of the trip. an art gallery. A romantic dinner and an evening stroll in Old Montreal</p>
       </div>
     </div>
 {/snippet}
@@ -1771,7 +1771,7 @@ let width = $state(1280);
         <p class="leading-[1.2] mb-0">Wolf & Workman</p>
         <p class="leading-[1.2] mb-0">Stash Cafe</p>
         <p class="leading-[1.2] mb-0">Pub St.Pierre</p>
-        <p class="leading-[1.2]">Carmin Square - duck confit</p>
+        <p class="leading-[1.2]">Carmin Square</p>
       </div>
     </div>
 {/snippet}
@@ -1784,7 +1784,7 @@ let width = $state(1280);
       </h5>
       <div class="[word-break:break-word] flex flex-col font-['Fragment_Mono:Regular',monospace] justify-center leading-[0] min-w-full not-italic relative shrink-0 text-[#f85452] text-[14px] tracking-[-0.02em] w-[min-content]" data-node-id="64:39343">
         <p class="leading-[1.2] mb-0">MBAM - Chiharu Shiota exhibition</p>
-        <p class="leading-[1.2]">bar hopping</p>
+        <p class="leading-[1.2]">evening stroll</p>
       </div>
     </div>
 {/snippet}
@@ -2729,7 +2729,7 @@ let width = $state(1280);
         At a glance
       </h5>
       <div class="[word-break:break-word] flex flex-col font-['Fragment_Mono:Regular',monospace] justify-center leading-[0] min-w-full not-italic relative shrink-0 text-[#f85452] text-[14px] tracking-[-0.02em] w-[min-content]" data-node-id="64:39134">
-        <p class="leading-[1.2]">The biggest night of the trip. an art gallery. A romantic dinner or bar hopping in Old Montreal</p>
+        <p class="leading-[1.2]">The biggest night of the trip. an art gallery. A romantic dinner and an evening stroll in Old Montreal</p>
       </div>
     </div>
 {/snippet}
@@ -2744,7 +2744,7 @@ let width = $state(1280);
         <p class="leading-[1.2] mb-0">Wolf & Workman</p>
         <p class="leading-[1.2] mb-0">Stash Cafe</p>
         <p class="leading-[1.2] mb-0">Pub St.Pierre</p>
-        <p class="leading-[1.2]">Carmin Square - duck confit</p>
+        <p class="leading-[1.2]">Carmin Square</p>
       </div>
     </div>
 {/snippet}
@@ -2757,7 +2757,7 @@ let width = $state(1280);
       </h5>
       <div class="[word-break:break-word] flex flex-col font-['Fragment_Mono:Regular',monospace] justify-center leading-[0] min-w-full not-italic relative shrink-0 text-[#f85452] text-[14px] tracking-[-0.02em] w-[min-content]" data-node-id="64:39143">
         <p class="leading-[1.2] mb-0">MBAM - Chiharu Shiota exhibition</p>
-        <p class="leading-[1.2]">bar hopping</p>
+        <p class="leading-[1.2]">evening stroll</p>
       </div>
     </div>
 {/snippet}

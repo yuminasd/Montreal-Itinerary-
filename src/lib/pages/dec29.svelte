@@ -295,11 +295,11 @@ let width = $state(1280);
         Food
       </h5>
       <div class="[word-break:break-word] flex flex-col font-['Fragment_Mono:Regular',monospace] justify-center leading-[0] min-w-full not-italic relative shrink-0 text-[#f85452] text-[12px] tracking-[-0.02em] w-[min-content]" data-node-id="64:37038">
-        <p class="leading-[1.2] mb-0">La Buche - maple glazed pork</p>
+        <p class="leading-[1.2] mb-0">La Buche</p>
         <p class="leading-[1.2] mb-0">Fromagerie - goat milk icecream</p>
         <p class="leading-[1.2] mb-0">La Cuisine - french onion soup</p>
         <p class="leading-[1.2] mb-0">Le Bellig - crepes</p>
-        <p class="leading-[1.2]">Le Complices - charcuterie box</p>
+        <p class="leading-[1.2]">Le Complices - snack box</p>
       </div>
     </div>
 {/snippet}
@@ -758,11 +758,11 @@ let width = $state(1280);
         Food
       </h5>
       <div class="[word-break:break-word] flex flex-col font-['Fragment_Mono:Regular',monospace] justify-center leading-[0] min-w-full not-italic relative shrink-0 text-[#f85452] text-[14px] tracking-[-0.02em] w-[min-content]" data-node-id="64:36832">
-        <p class="leading-[1.2] mb-0">La Buche - maple glazed pork</p>
+        <p class="leading-[1.2] mb-0">La Buche</p>
         <p class="leading-[1.2] mb-0">Fromagerie - goat milk icecream</p>
         <p class="leading-[1.2] mb-0">La Cuisine - french onion soup</p>
         <p class="leading-[1.2] mb-0">Le Bellig - crepes</p>
-        <p class="leading-[1.2]">Le Complices - charcuterie box</p>
+        <p class="leading-[1.2]">Le Complices - snack box</p>
       </div>
     </div>
 {/snippet}
@@ -1237,11 +1237,11 @@ let width = $state(1280);
         Food
       </h5>
       <div class="[word-break:break-word] flex flex-col font-['Fragment_Mono:Regular',monospace] justify-center leading-[0] min-w-full not-italic relative shrink-0 text-[#f85452] text-[14px] tracking-[-0.02em] w-[min-content]" data-node-id="64:36626">
-        <p class="leading-[1.2] mb-0">La Buche - maple glazed pork</p>
+        <p class="leading-[1.2] mb-0">La Buche</p>
         <p class="leading-[1.2] mb-0">Fromagerie - goat milk icecream</p>
         <p class="leading-[1.2] mb-0">La Cuisine - french onion soup</p>
         <p class="leading-[1.2] mb-0">Le Bellig - crepes</p>
-        <p class="leading-[1.2]">Le Complices - charcuterie box</p>
+        <p class="leading-[1.2]">Le Complices - snack box</p>
       </div>
     </div>
 {/snippet}

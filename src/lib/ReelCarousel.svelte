@@ -13,7 +13,7 @@
 	const BY_DAY: Record<string, Card[]> = {
 		// Dec 26 text: flight arrival 11:34pm, taxi downtown, Poutine La Banquise
 		dec26: [
-			R('DYnwFfJO81i', 'Flying Calgary to Montreal', '@ericajaywilliams'),
+			R('DYwv9RpOL_7', 'La Banquise poutine tasting', '@joseph_video'),
 			R('DVKJBy2ESLB', 'La Banquise poutine, in the snow', '@montrealonly'),
 			C('La Banquise', 'Poutine La Banquise', 'la-banquise', 'DEC.26')
 		],
@@ -43,7 +43,7 @@
 			C('VIA Rail in the snow', 'Montreal to Quebec City', 'via-rail', 'DEC.29', 'viarail.ca'),
 			R('DeA3y5YAk3f', 'Petit-Champlain red door', '@foodtraveleisure'),
 			C('The red door, Petit-Champlain', 'Old Town Quebec City', 'red-door', 'DEC.29', 'fodors.com'),
-			R('DMsiF-suneJ', 'La Buche, maple glazed pork', '@adventureswithcarli'),
+			R('DMsiF-suneJ', 'La Buche maple flavours', '@adventureswithcarli'),
 			C('La Buche', 'Old Town Quebec City', 'la-buche', 'DEC.29', '2foodtrippers.com'),
 			R('DhGWXbOyLWr', 'Dufferin Toboggan at dusk', '@explorewithanubhav'),
 			C('Terrasse Dufferin toboggan', 'Quebec City', 'dufferin', 'DEC.29')
@@ -56,14 +56,13 @@
 			C('Dog sled team', 'Dog Sled', 'dog-sled', 'DEC.30', 'experience.transat.com'),
 			R('DV1x700ASBC', 'Ice canoeing, St. Lawrence', '@jade_chasseqc'),
 			C('Ice canoeing', 'Ice Canoeing', 'ice-canoe', 'DEC.30', 'boboandchichi.com'),
-			C('Strom Spa', 'Strom Spa', 'strom-spa', 'DEC.30', 'parcourscanada.com')
+			C('Strom Spa', 'Strom Spa', 'strom-spa', 'DEC.30', 'parcourscanada.com'),
+			C('Tea ceremony with Jeremy', 'Visit family friend Jeremy', 'tea-ceremony', 'DEC.30', 'local-t.com')
 		],
-		// Dec 31 text: MBAM Chiharu Shiota, dinner/bar hopping Old Montreal (Wolf & Workman)
+		// Dec 31 text: MBAM Chiharu Shiota, dinner and evening stroll Old Montreal
 		dec31: [
 			R('DdwMyl2ir7b', 'MBAM Chiharu Shiota exhibition', '@mbamtl'),
-			C('Chiharu Shiota at MBAM', 'MBAM exhibition', 'mbam', 'DEC.31', 'mbam.qc.ca'),
-			R('DKNU5mGpnvb', 'Wolf & Workman, Old Montreal', '@wolfandworkman'),
-			C('Wolf & Workman', 'Bar hopping, Old Montreal', 'wolf-workman', 'DEC.31', 'sdcvieuxmontreal.com')
+			C('Chiharu Shiota at MBAM', 'MBAM exhibition', 'mbam', 'DEC.31', 'mbam.qc.ca')
 		],
 		// Jan 1 text: Arthurs Nosh Bar brunch, Grand Marche de Noel, ferris wheel
 		jan1: [
@@ -124,6 +123,9 @@
 
 {#if cards.length}
 	<section bind:this={root} class="reel-carousel" aria-label="Reels for this day">
+		{#if day === 'dec30'}
+			<p class="day-note">Also today: visit family friend Jeremy for a tea ceremony</p>
+		{/if}
 		<div class="reel-head">
 			<h2>Preview this day</h2>
 			<div class="reel-nav">
@@ -296,6 +298,13 @@
 		color: inherit;
 	}
 
+	.day-note {
+		font-family: 'Casual Human:Regular', cursive;
+		color: #f85452;
+		font-size: clamp(28px, 5vw, 44px);
+		line-height: 1.2;
+		margin: 0 0 24px;
+	}
 	.destination { height: 480px; overflow: hidden; background: #fdf9f6; }
 	.destination img { width: 100%; height: 100%; object-fit: cover; display: block; }
 </style>
