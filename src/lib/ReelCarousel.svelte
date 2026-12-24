@@ -20,7 +20,9 @@
 		// Dec 27 text: brunch (Dandy, Crew Cafe), Rue Saint-Paul shopping, Old Port ferris wheel, AURA Basilica
 		dec27: [
 			C('Dandy pancakes', 'Trendy brunch', 'dandy', 'DEC.27'),
+			R('DW2fsCZAUWi', 'Crew Collective and Cafe', '@_sudoutdoors_'),
 			C('Crew Cafe', 'Crew Cafe', 'crew-cafe', 'DEC.27'),
+			R('DeUnQDPOeTz', 'Vintage shopping, Old Montreal', '@sam.de.notre.dame'),
 			C('Rue Saint-Paul', 'Designer shopping, Old Montreal', 'rue-saint-paul', 'DEC.27'),
 			C('Grande Roue, Old Port', 'Ferris wheel after dark', 'grande-roue', 'DEC.27'),
 			R('Dc3ZECkh1ra', 'AURA at Notre-Dame Basilica', '@angelikadtx', 'Planned')
@@ -29,7 +31,9 @@
 		dec28: [
 			R('DZAqitwBZPy', 'St-Viateur Bagel', '@joey_wellness'),
 			C('St-Viateur Bagel', 'Mile End', 'st-viateur', 'DEC.28'),
+			R('DWvHs30DotJ', 'Bernie Beigne donuts glazing', '@foodgressing'),
 			C('Bernie Beigne donuts', 'Bernie Beigne', 'bernie-beigne', 'DEC.28'),
+			R('DgVQSG8xkBd', 'Kapara Vintage, Saint-Laurent', '@kaparavintage'),
 			C('Empire Exchange', 'Vintage, Boulevard Saint-Laurent', 'empire-exchange', 'DEC.28'),
 			C('Boulevard Saint-Laurent', 'Vintage and local crawl', 'saint-laurent', 'DEC.28')
 		],
@@ -63,6 +67,7 @@
 		],
 		// Jan 1 text: Arthurs Nosh Bar brunch, Grand Marche de Noel, ferris wheel
 		jan1: [
+			R('DgDE8rgTiLK', "Arthur's Nosh Bar brunch", '@tastet.ca'),
 			C("Arthur's Nosh Bar", 'Slow brunch', 'arthurs', 'JAN.01'),
 			R('DfTIGY6ut0b', 'Grand Marche de Noel', '@zai.eats'),
 			C('Grand Marche de Noel', 'Place des Festivals', 'grand-marche', 'JAN.01'),
@@ -71,16 +76,19 @@
 		],
 		// Jan 2 text: Atwater Market, Leche donuts, Bernice matcha, Estudio Niksen, Bota Bota spa
 		jan2: [
-			R('Dg_AnKDxcJS', 'Atwater Market, Saint-Henri', '@emilierossignolarts'),
+			R('DbbDA1IRJV-', 'Atwater Market tour', '@placesinmtl'),
 			C('Atwater Market', 'Saint-Henri morning', 'atwater', 'JAN.02'),
+			R('DWcaAN_Ek5M', 'Leche Desserts tasting', '@marleeats_'),
 			C('Leche donuts', 'Leche', 'leche', 'JAN.02'),
 			C('Bernice matcha', 'Bernice', 'bernice', 'JAN.02'),
+			R('DNhLN6OOFFW', 'Estudio Niksen store tour', '@mangiabeneboys'),
 			C('Estudio Niksen', 'Saint-Henri shopping', 'niksen', 'JAN.02'),
+			R('DXA0iSdjI8Y', 'Bota Bota winter spa day', '@bymonicahart'),
 			C('Bota Bota spa', 'Bota Bota', 'bota-bota', 'JAN.02')
 		],
 		// Jan 3 text: 6:15am rush to airport, back to Calgary
 		jan3: [
-			R('DZIpXJ4verU', 'YUL airport, flying to Calgary', '@itskimcal_'),
+			R('DOQDw63jWO5', 'Montreal YUL to Calgary YYC', '@genevievecote_official'),
 			C('Montreal airport departures', '6:15am rush to the airport', 'yul', 'JAN.03'),
 			C('Back to Calgary', 'Home', 'yyc', 'JAN.03')
 		]
