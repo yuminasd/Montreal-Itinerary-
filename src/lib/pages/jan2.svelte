@@ -385,7 +385,7 @@ let width = $state(1280);
 
 {#snippet Frame1171275487Mobile()}
     <div class="content-stretch flex gap-[48px] items-start relative shrink-0 w-full" data-node-id="64:46424">
-      <a class="block flex-[1_0_0] min-w-px relative" href="/dec30" target="_self">
+      <a class="block flex-[1_0_0] min-w-px relative" href="/jan1" target="_self">
         {@render ButtonsMobile1()}
       </a>
       <a class="block flex-[1_0_0] min-w-px relative" href="/jan3" target="_self">
@@ -851,7 +851,7 @@ let width = $state(1280);
 
 {#snippet Frame1171275487Tablet()}
     <div class="content-stretch flex gap-[48px] items-start relative shrink-0 w-full" data-node-id="64:46239">
-      <a class="block flex-[1_0_0] min-w-px relative" href="/dec30" target="_self">
+      <a class="block flex-[1_0_0] min-w-px relative" href="/jan1" target="_self">
         {@render ButtonsTablet1()}
       </a>
       <a class="block flex-[1_0_0] min-w-px relative" href="/jan3" target="_self">
@@ -1333,7 +1333,7 @@ let width = $state(1280);
 
 {#snippet Frame1171275487Desktop()}
     <div class="content-stretch flex gap-[24px] items-start relative shrink-0 w-full" data-node-id="64:46054">
-      <a class="block flex-[1_0_0] min-w-px relative" href="/dec30" target="_self">
+      <a class="block flex-[1_0_0] min-w-px relative" href="/jan1" target="_self">
         {@render ButtonsDesktop1()}
       </a>
       <a class="block flex-[1_0_0] min-w-px relative" href="/jan3" target="_self">

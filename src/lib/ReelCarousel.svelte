@@ -2,51 +2,51 @@
 	import { onMount } from 'svelte';
 
 	type Reel = { kind: 'reel'; id: string; title: string; handle: string; note?: string };
-	type Collage = { kind: 'collage'; title: string; spots: string[]; stamp: string };
+	type Collage = { kind: 'graphic'; title: string; place: string; src: string; stamp: string };
 	type Card = Reel | Collage;
 
 	const R = (id: string, title: string, handle: string, note?: string): Reel => ({ kind: 'reel', id, title, handle, note });
-	const C = (title: string, stamp: string, spots: string[]): Collage => ({ kind: 'collage', title, stamp, spots });
+	const C = (title: string, place: string, src: string, stamp: string): Collage => ({ kind: 'graphic', title, place, src, stamp });
 
 	const BY_DAY: Record<string, Card[]> = {
 		dec26: [
 			R('DTva86KDvbA', 'Snowfall in the Plateau', '@abedabroad'),
-			C('Arrival night', 'DEC.26', ['Land late, taxi to the Plateau', 'Keypad check-in', 'First poutine if we are still standing']),
+			C('Le Plateau, Montreal', 'Le Plateau', '/assets/destinations/dec26-plateau.svg', 'DEC.26'),
 			R('DfYI1jjPnHR', 'Le Petit Dep', '@toronto.sisters')
 		],
 		dec27: [
 			R('Dc3ZECkh1ra', 'AURA at Notre-Dame Basilica', '@angelikadtx', 'Planned'),
 			R('DE-c6vCqVB6', 'Snowy Old Port postcard', '@canada'),
-			C('Old Montreal day', 'DEC.27', ['Notre-Dame Basilica', 'Old Port + Grande Roue', 'Le Petit Dep, roam for food'])
+			C('Notre-Dame Basilica', 'Old Montreal', '/assets/destinations/dec27-notre-dame.svg', 'DEC.27')
 		],
 		dec28: [
 			R('DZAqitwBZPy', 'St-Viateur Bagel', '@joey_wellness'),
 			R('DgVQSG8xkBd', 'Kapara Vintage, Saint-Laurent', '@kaparavintage'),
-			C('Plateau + thrifting', 'DEC.28', ['Bagels in Mile End', 'Saint-Laurent vintage', 'Snow day, short hops'])
+			C('Mile End bagels', 'Mile End', '/assets/destinations/dec28-mile-end.svg', 'DEC.28')
 		],
 		dec29: [
 			R('DeA3y5YAk3f', 'Petit-Champlain, Quebec City', '@foodtraveleisure'),
-			C('Quebec City overnight', 'DEC.29', ['Early train in', 'Petit-Champlain red door', 'Maple dessert, Saint-Roch night'])
+			C('Petit-Champlain', 'Quebec City', '/assets/destinations/dec29-petit-champlain.svg', 'DEC.29')
 		],
 		dec30: [
 			R('DhGWXbOyLWr', 'Terrasse Dufferin toboggan', '@explorewithanubhav'),
-			C('Quebec City, round two', 'DEC.30', ['Toboggan run', 'Place D\'Youville skating', 'Evening train back'])
+			C('Terrasse Dufferin toboggan', 'Quebec City', '/assets/destinations/dec30-dufferin.svg', 'DEC.30')
 		],
 		dec31: [
 			R('DPkg3MhDabw', 'Grande Roue de Montreal', '@julia_tastes', 'Booked'),
 			R('DSaIEI1DIWe', 'Montreal, winter edition', '@montrealtravelers'),
-			C('New Year\'s Eve', 'DEC.31', ['MMFA afternoon', 'Eat early, roam', 'Midnight outside, warmest layer'])
+			C('Grande Roue, Old Port', 'Old Port', '/assets/destinations/dec31-grande-roue.svg', 'DEC.31')
 		],
 		jan1: [
 			R('DfTIGY6ut0b', 'Grand Marche de Noel', '@zai.eats'),
-			C('New Year\'s Day', 'JAN.01', ['Slow morning', 'Grand Marche 3-10pm', 'Ferris wheel lights'])
+			C('Grande Roue, Old Port', 'Old Port', '/assets/destinations/dec31-grande-roue.svg', 'DEC.31')
 		],
 		jan2: [
 			R('Dg_AnKDxcJS', 'Atwater Market, Saint-Henri', '@emilierossignolarts'),
-			C('Saint-Henri day', 'JAN.02', ['Atwater Market', 'Studio Niksen', 'Canal-side wander'])
+			C('Atwater Market', 'Saint-Henri', '/assets/destinations/jan2-atwater.svg', 'JAN.02')
 		],
 		jan3: [
-			C('Home day', 'JAN.03', ['One last quick sleep', 'Morning flight home', 'Montreal, parfait']),
+			C('Montreal to home', 'Departure', '/assets/destinations/jan3-departure.svg', 'JAN.03'),
 			R('DTva86KDvbA', 'Snowfall in the Plateau', '@abedabroad')
 		]
 	};
@@ -106,19 +106,12 @@
 							<p class="reel-handle">{card.handle} &middot; <a href={`https://www.instagram.com/reel/${card.id}/`} target="_blank" rel="noreferrer">Open in Instagram</a></p>
 						</div>
 					{:else}
-						<div class="collage" aria-label={`Preview collage: ${card.title}`}>
-							<img class="collage-main" src="/assets/18a3c4a09210ac9419761b4f4987500637eb1bd3.png" alt="" />
-							<img class="collage-photo" src="/assets/baa7527a862cff03003b16ac99bafb10d321b6ab.png" alt="Jay and Allyssa" />
-							<img class="collage-stamp" src="/assets/446747ae0add701d60bc5b2c879f3add6d06e306.png" alt="" />
-							<span class="collage-date">{card.stamp}</span>
-							<div class="collage-text">
-								<p class="collage-title">{card.title}</p>
-								<ul>{#each card.spots as spot}<li>{spot}</li>{/each}</ul>
-							</div>
+						<div class="destination">
+							<img src={card.src} alt={`Destination graphic: ${card.title}, ${card.place}`} />
 						</div>
 						<div class="reel-meta">
-							<p class="reel-title">{card.title}<span class="reel-note">Preview</span></p>
-							<p class="reel-handle">Jay &amp; Allyssa &middot; {card.stamp}</p>
+							<p class="reel-title">{card.title}<span class="reel-note">Destination</span></p>
+							<p class="reel-handle">{card.place} &middot; {card.stamp}</p>
 						</div>
 					{/if}
 				</article>
@@ -260,12 +253,6 @@
 		color: inherit;
 	}
 
-	.collage { position: relative; height: 480px; overflow: hidden; background: #fdf9f6; }
-	.collage-main { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: .9; }
-	.collage-photo { position: absolute; right: 14px; top: 52px; width: 46%; aspect-ratio: 4/3; object-fit: cover; border: 6px solid #fffdf9; transform: rotate(4deg); box-shadow: 0 8px 24px rgba(73,73,61,.25); }
-	.collage-stamp { position: absolute; left: 12px; top: 14px; width: 92px; transform: rotate(-7deg); }
-	.collage-date { position: absolute; right: 14px; top: 14px; font-family: 'Fragment Mono:Regular', monospace; background: #f85452; color: #fdf9f6; padding: 4px 10px; font-size: 13px; letter-spacing: .08em; }
-	.collage-text { position: absolute; left: 14px; right: 14px; bottom: 14px; background: rgba(253,249,246,.94); border: 2px dashed #f85452; padding: 14px 16px; }
-	.collage-title { font-family: 'Casual Human:Regular', cursive; color: #f85452; font-size: 34px; line-height: 1.1; margin: 0 0 8px; }
-	.collage-text ul { margin: 0; padding-left: 18px; font-family: 'Fragment Mono:Regular', monospace; font-size: 13px; line-height: 1.55; color: #49493d; text-transform: uppercase; }
+	.destination { height: 480px; overflow: hidden; background: #fdf9f6; }
+	.destination img { width: 100%; height: 100%; object-fit: cover; display: block; }
 </style>

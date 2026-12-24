@@ -472,7 +472,7 @@ let width = $state(1280);
       <a class="block flex-[1_0_0] min-w-px relative" href="/dec26" target="_self">
         {@render ButtonsMobile1()}
       </a>
-      <a class="block flex-[1_0_0] min-w-px relative" href="/dec26" target="_self">
+      <a class="block flex-[1_0_0] min-w-px relative" href="/dec28" target="_self">
         {@render ButtonsMobile2()}
       </a>
     </div>
@@ -1022,7 +1022,7 @@ let width = $state(1280);
       <a class="block flex-[1_0_0] min-w-px relative" href="/dec26" target="_self">
         {@render ButtonsTablet1()}
       </a>
-      <a class="block flex-[1_0_0] min-w-px relative" href="/dec26" target="_self">
+      <a class="block flex-[1_0_0] min-w-px relative" href="/dec28" target="_self">
         {@render ButtonsTablet2()}
       </a>
     </div>
@@ -1588,7 +1588,7 @@ let width = $state(1280);
       <a class="block flex-[1_0_0] min-w-px relative" href="/dec26" target="_self">
         {@render ButtonsDesktop1()}
       </a>
-      <a class="block flex-[1_0_0] min-w-px relative" href="/dec26" target="_self">
+      <a class="block flex-[1_0_0] min-w-px relative" href="/dec28" target="_self">
         {@render ButtonsDesktop2()}
       </a>
     </div>
