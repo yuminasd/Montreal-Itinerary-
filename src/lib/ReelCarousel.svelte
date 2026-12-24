@@ -2,52 +2,87 @@
 	import { onMount } from 'svelte';
 
 	type Reel = { kind: 'reel'; id: string; title: string; handle: string; note?: string };
-	type Collage = { kind: 'graphic'; title: string; place: string; src: string; stamp: string };
+	type Collage = { kind: 'graphic'; title: string; place: string; src: string; stamp: string; credit?: string };
 	type Card = Reel | Collage;
 
 	const R = (id: string, title: string, handle: string, note?: string): Reel => ({ kind: 'reel', id, title, handle, note });
-	const C = (title: string, place: string, src: string, stamp: string): Collage => ({ kind: 'graphic', title, place, src, stamp });
+	const C = (title: string, place: string, file: string, stamp: string, credit?: string): Collage => ({ kind: 'graphic', title, place, src: `/assets/places/${file}.svg`, stamp, credit });
+	// Photo cards are actual place photos found via image search, downloaded and
+	// embedded locally (source page in credit). Cards follow each page's text order.
 
 	const BY_DAY: Record<string, Card[]> = {
+		// Dec 26 text: flight arrival 11:34pm, taxi downtown, Poutine La Banquise
 		dec26: [
-			R('DTva86KDvbA', 'Snowfall in the Plateau', '@abedabroad'),
-			C('Le Plateau, Montreal', 'Le Plateau', '/assets/destinations/dec26-plateau.svg', 'DEC.26'),
-			R('DfYI1jjPnHR', 'Le Petit Dep', '@toronto.sisters')
+			R('DYnwFfJO81i', 'Flying Calgary to Montreal', '@ericajaywilliams'),
+			R('DVKJBy2ESLB', 'La Banquise poutine, in the snow', '@montrealonly'),
+			C('La Banquise', 'Poutine La Banquise', 'la-banquise', 'DEC.26')
 		],
+		// Dec 27 text: brunch (Dandy, Crew Cafe), Rue Saint-Paul shopping, Old Port ferris wheel, AURA Basilica
 		dec27: [
-			R('Dc3ZECkh1ra', 'AURA at Notre-Dame Basilica', '@angelikadtx', 'Planned'),
-			R('DE-c6vCqVB6', 'Snowy Old Port postcard', '@canada'),
-			C('Notre-Dame Basilica', 'Old Montreal', '/assets/destinations/dec27-notre-dame.svg', 'DEC.27')
+			C('Dandy pancakes', 'Trendy brunch', 'dandy', 'DEC.27'),
+			C('Crew Cafe', 'Crew Cafe', 'crew-cafe', 'DEC.27'),
+			C('Rue Saint-Paul', 'Designer shopping, Old Montreal', 'rue-saint-paul', 'DEC.27'),
+			C('Grande Roue, Old Port', 'Ferris wheel after dark', 'grande-roue', 'DEC.27'),
+			R('Dc3ZECkh1ra', 'AURA at Notre-Dame Basilica', '@angelikadtx', 'Planned')
 		],
+		// Dec 28 text: St-Viateur Bagel, Bernie Beigne donuts, Saint-Laurent vintage (Empire Exchange, Seconde)
 		dec28: [
 			R('DZAqitwBZPy', 'St-Viateur Bagel', '@joey_wellness'),
-			R('DgVQSG8xkBd', 'Kapara Vintage, Saint-Laurent', '@kaparavintage'),
-			C('Mile End bagels', 'Mile End', '/assets/destinations/dec28-mile-end.svg', 'DEC.28')
+			C('St-Viateur Bagel', 'Mile End', 'st-viateur', 'DEC.28'),
+			C('Bernie Beigne donuts', 'Bernie Beigne', 'bernie-beigne', 'DEC.28'),
+			C('Empire Exchange', 'Vintage, Boulevard Saint-Laurent', 'empire-exchange', 'DEC.28'),
+			C('Boulevard Saint-Laurent', 'Vintage and local crawl', 'saint-laurent', 'DEC.28')
 		],
+		// Dec 29 text: VIA Rail to Quebec City, red door, La Buche, Dufferin Toboggan
 		dec29: [
-			R('DeA3y5YAk3f', 'Petit-Champlain, Quebec City', '@foodtraveleisure'),
-			C('Petit-Champlain', 'Quebec City', '/assets/destinations/dec29-petit-champlain.svg', 'DEC.29')
+			R('DSp3pMnjor3', 'VIA Rail Montreal to Quebec City', '@boraozturk14'),
+			C('VIA Rail in the snow', 'Montreal to Quebec City', 'via-rail', 'DEC.29', 'viarail.ca'),
+			R('DeA3y5YAk3f', 'Petit-Champlain red door', '@foodtraveleisure'),
+			C('The red door, Petit-Champlain', 'Old Town Quebec City', 'red-door', 'DEC.29', 'fodors.com'),
+			R('DMsiF-suneJ', 'La Buche, maple glazed pork', '@adventureswithcarli'),
+			C('La Buche', 'Old Town Quebec City', 'la-buche', 'DEC.29', '2foodtrippers.com'),
+			R('DhGWXbOyLWr', 'Dufferin Toboggan at dusk', '@explorewithanubhav'),
+			C('Terrasse Dufferin toboggan', 'Quebec City', 'dufferin', 'DEC.29')
 		],
+		// Dec 30 text: Montmorency Falls cable car, Dog Sled, Ice Canoeing, Strom Spa, VIA back
 		dec30: [
-			R('DhGWXbOyLWr', 'Terrasse Dufferin toboggan', '@explorewithanubhav'),
-			C('Terrasse Dufferin toboggan', 'Quebec City', '/assets/destinations/dec30-dufferin.svg', 'DEC.30')
+			R('DUOYbXTgY44', 'Montmorency Falls, frozen', '@canada'),
+			C('Montmorency Falls cable car', 'Bigger than Niagara', 'montmorency', 'DEC.30', 'comejoinmyjourney.com'),
+			R('DVIZSLmjeIZ', 'Dog sledding near Quebec City', '@anish.nkr'),
+			C('Dog sled team', 'Dog Sled', 'dog-sled', 'DEC.30', 'experience.transat.com'),
+			R('DV1x700ASBC', 'Ice canoeing, St. Lawrence', '@jade_chasseqc'),
+			C('Ice canoeing', 'Ice Canoeing', 'ice-canoe', 'DEC.30', 'boboandchichi.com'),
+			C('Strom Spa', 'Strom Spa', 'strom-spa', 'DEC.30', 'parcourscanada.com')
 		],
+		// Dec 31 text: MBAM Chiharu Shiota, dinner/bar hopping Old Montreal (Wolf & Workman)
 		dec31: [
-			R('DPkg3MhDabw', 'Grande Roue de Montreal', '@julia_tastes', 'Booked'),
-			R('DSaIEI1DIWe', 'Montreal, winter edition', '@montrealtravelers'),
-			C('Grande Roue, Old Port', 'Old Port', '/assets/destinations/dec31-grande-roue.svg', 'DEC.31')
+			R('DdwMyl2ir7b', 'MBAM Chiharu Shiota exhibition', '@mbamtl'),
+			C('Chiharu Shiota at MBAM', 'MBAM exhibition', 'mbam', 'DEC.31', 'mbam.qc.ca'),
+			R('DKNU5mGpnvb', 'Wolf & Workman, Old Montreal', '@wolfandworkman'),
+			C('Wolf & Workman', 'Bar hopping, Old Montreal', 'wolf-workman', 'DEC.31', 'sdcvieuxmontreal.com')
 		],
+		// Jan 1 text: Arthurs Nosh Bar brunch, Grand Marche de Noel, ferris wheel
 		jan1: [
+			C("Arthur's Nosh Bar", 'Slow brunch', 'arthurs', 'JAN.01'),
 			R('DfTIGY6ut0b', 'Grand Marche de Noel', '@zai.eats'),
-			C('Grande Roue, Old Port', 'Old Port', '/assets/destinations/dec31-grande-roue.svg', 'DEC.31')
+			C('Grand Marche de Noel', 'Place des Festivals', 'grand-marche', 'JAN.01'),
+			R('DPkg3MhDabw', 'Grande Roue ferris wheel', '@julia_tastes'),
+			C('Grande Roue', 'Ferris wheel ride', 'jan1-roue', 'JAN.01')
 		],
+		// Jan 2 text: Atwater Market, Leche donuts, Bernice matcha, Estudio Niksen, Bota Bota spa
 		jan2: [
 			R('Dg_AnKDxcJS', 'Atwater Market, Saint-Henri', '@emilierossignolarts'),
-			C('Atwater Market', 'Saint-Henri', '/assets/destinations/jan2-atwater.svg', 'JAN.02')
+			C('Atwater Market', 'Saint-Henri morning', 'atwater', 'JAN.02'),
+			C('Leche donuts', 'Leche', 'leche', 'JAN.02'),
+			C('Bernice matcha', 'Bernice', 'bernice', 'JAN.02'),
+			C('Estudio Niksen', 'Saint-Henri shopping', 'niksen', 'JAN.02'),
+			C('Bota Bota spa', 'Bota Bota', 'bota-bota', 'JAN.02')
 		],
+		// Jan 3 text: 6:15am rush to airport, back to Calgary
 		jan3: [
-			C('Montreal to home', 'Departure', '/assets/destinations/jan3-departure.svg', 'JAN.03'),
-			R('DTva86KDvbA', 'Snowfall in the Plateau', '@abedabroad')
+			R('DZIpXJ4verU', 'YUL airport, flying to Calgary', '@itskimcal_'),
+			C('Montreal airport departures', '6:15am rush to the airport', 'yul', 'JAN.03'),
+			C('Back to Calgary', 'Home', 'yyc', 'JAN.03')
 		]
 	};
 
@@ -107,11 +142,11 @@
 						</div>
 					{:else}
 						<div class="destination">
-							<img src={card.src} alt={`Destination graphic: ${card.title}, ${card.place}`} />
+							<img src={card.src} alt={`Photo of ${card.title}, ${card.place}`} />
 						</div>
 						<div class="reel-meta">
-							<p class="reel-title">{card.title}<span class="reel-note">Destination</span></p>
-							<p class="reel-handle">{card.place} &middot; {card.stamp}</p>
+							<p class="reel-title">{card.title}<span class="reel-note">Photo</span></p>
+							<p class="reel-handle">{card.place} &middot; {card.stamp}{#if card.credit} &middot; photo: {card.credit}{/if}</p>
 						</div>
 					{/if}
 				</article>
